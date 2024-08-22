@@ -1,0 +1,1 @@
+- [shortcourses(1시간, 무료) - ChatGPT Prompt Engineering for Developers 강좌](https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/)
