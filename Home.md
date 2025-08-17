@@ -1,3 +1,5 @@
+- [KoreaTech-Prompt Engineering for LLM Service(이소영 박사)](https://www.notion.so/Prompt-Engineering-for-LLM-Service-0816-0817-2237668225d7809cb7ece7ecc66a190f)
+
 ### 프롬프트 엔지니어링
 - 가장 큰 관심은 언어 모델 추론 능력 향상
 - 대형 언어 모델(LLM, Large Language Model)을 효율적으로 활용하기 위해 적절한 입력 형식을 설계하는 과정.
