@@ -1,3 +1,5 @@
+- slide : [](), [refer](https://notebooklm.google.com/notebook/115ad239-8e28-483e-a744-74af51fd8616)
+
 # 프롬프트 엔지니어링 기초 및 작성 가이드
 
 ## 개요
