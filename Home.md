@@ -1,4 +1,4 @@
-- slide : [](), [refer](https://notebooklm.google.com/notebook/115ad239-8e28-483e-a744-74af51fd8616)
+- slide : [프롬프트 엔지니어링 기초 및 LLM 활용 전략](https://vwmmhala.gensparkspace.com/), [refer](https://notebooklm.google.com/notebook/115ad239-8e28-483e-a744-74af51fd8616)
 
 # 프롬프트 엔지니어링 기초 및 작성 가이드
 
