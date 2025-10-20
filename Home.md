@@ -155,11 +155,15 @@ graph LR
 ### 6.1 세 가지 핵심 기준
 
 ```mermaid
-triangle
-    title 프롬프트 작성 기준
+flowchart TD
+    title["프롬프트 작성 기준"]
     A[목적의 명확성]
     B[맥락의 구체성]
     C[출력 형식의 명확성]
+
+    title --> A
+    title --> B
+    title --> C
 ```
 
 | 기준 | 설명 | 체크포인트 |
